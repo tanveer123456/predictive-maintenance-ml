@@ -1,0 +1,28 @@
+# Virtual environment
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Environment secrets
+.env
+
+# Large/raw data files
+data/raw/
+data/processed/
+
+# Trained model artifacts
+models/*.pkl
+models/*.joblib
+
+# IDE settings
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
